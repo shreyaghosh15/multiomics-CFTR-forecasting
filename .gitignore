@@ -1,0 +1,32 @@
+# Exclude folders we don't want in the repo
+/archive/
+/docs/
+/slurm/
+/notes/
+
+# Data and results:
+# data/raw/*
+# data/interim/*
+# data/processed/*
+# results/models/*
+# results/logs/*
+
+# Jupyter & Python noise
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.env
+.venv
+.DS_Store
+
+# DVC and MLflow (optional)
+# .dvc/
+mlruns/
+reports/
+results/exploratory_analysis/
+results/inference/V0-baseline/
+results/modeling/trees/V0-baseline/
+results/modeling/trees/V0-legacy/
