@@ -7,8 +7,10 @@
 This repository is the public code companion to my Computer Science master's thesis on forecasting individual clinical outcomes after
 elexacaftor/tezacaftor/ivacaftor (ETI) therapy in cystic fibrosis (CF). The study integrates irregular longitudinal clinical records, respiratory shotgun metagenomics, and systemic inflammatory-marker profiles to predict the next recorded value of five continuous outcomes: BMI, FEV1pp, MEF25, Lung Clearance Index (LCI), and sweat chloride.
 
-To the best of the literature reviewed for the thesis, previous work in this setting primarily described cohort-level change or classified treatment response. This study instead formulates response prediction as patient-level, multi-target regression using all information available up to the current visit and evaluates whether the resulting models generalise to unseen patients,
-age cohorts, and clinical sites.
+To the best of the literature reviewed for this study, prior work in this space has largely fallen into a few categories: clinical-only prognostic models that lose accuracy under external validation ([Qin et al., 2023](https://doi.org/10.1371/journal.pdig.0000179)); single-omics predictors such as microbiome-based classifiers ([Acosta et al., 2018](https://doi.org/10.1136/thoraxjnl-2018-211510); [Zhao et al., 2021](https://doi.org/10.1093/infdis/jiaa655)) or targeted proteomics ([Quon et al., 2016](https://doi.org/10.1136/thoraxjnl-2014-206710)); single-modality transcriptomic response prediction ([Yue et al., 2024](https://doi.org/10.1165/rcmb.2024-0103OC)); or descriptive multi-omics integration that characterizes host–microbe biology without forecasting future outcomes ([Lee et al., 2020](https://doi.org/10.3389/fphar.2020.569821); [O'Connor et al., 2022](https://doi.org/10.3389/fcimb.2022.805170); [Kruk et al., 2024](https://doi.org/10.1128/msystems.00929-23); [Frey et al., 2025](https://doi.org/10.1038/s41598-025-32565-y)). Multi-omics benchmarking work has also shown that no single integration strategy is uniformly best, and that missing modality overlap and batch effects remain major obstacles ([Hauptmann & Kramer, 2023](https://doi.org/10.1186/s12859-023-05166-7); [Flores et al., 2023](https://doi.org/10.3389/frai.2023.1098308); [Yu et al., 2024](https://doi.org/10.1186/s13059-024-03401-9)). Longitudinal, patient-level forecasting of continuous ETI outcomes from multiple integrated modalities remains largely unaddressed.
+This study fills that gap: it formulates response prediction as patient-level, multi-target regression using all information available up to the current visit, and evaluates whether the resulting models generalise to unseen patients, age cohorts, and clinical sites.
+
+
 
 ## Project Context
 
@@ -349,6 +351,7 @@ checkpoints, embeddings, and patient-level outputs are excluded.
     `-- Analysis-Notebooks/
         `-- final-analyses.ipynb         # Final cross-phase analysis logic
 ```
+Folder and script naming (e.g., setup-A through setup-E) reflects the experimental configurations explored during the thesis and predates a consistent naming scheme. The repository is being consolidated as the work is extended toward publication.
 
 ### Suggested Code Walk-Through
 
